@@ -1,0 +1,19 @@
+**/node_modules/
+**/.next/
+**/target/
+**/.idea/
+**/.env
+**/.env.local
+
+# Generated project archive
+GeoPathos_Complete_Project.zip
+
+**/__pycache__/
+**/*.pyc
+ai-ml/**/dataset/
+ai-ml/**/*.csv
+
+**/target/
+**/${project.build.directory}/
+**/__pycache__/
+**/*.pyc
